@@ -1,7 +1,18 @@
 "use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
 Object.defineProperty(exports, "__esModule", { value: true });
-console.log('Hello TypeSciprtaa');
-console.log('Hello TypeSciprtbb');
-console.log('Hello TypeSciprtcc');
-console.log('Hello TypeSciprtdd오오오오');
+const TodoItem_1 = __importDefault(require("./TodoItem"));
+const TodoCollection_1 = __importDefault(require("./TodoCollection"));
+const data_1 = require("./data");
+const sampleTodos = data_1.data.map((item) => new TodoItem_1.default(item.id, item.task, item.complete));
+const myTodoCollection = new TodoCollection_1.default("My Todo List", sampleTodos);
+myTodoCollection.addTodo("JavaScript 학습하기");
+myTodoCollection.addTodo("친구 만나기");
+myTodoCollection.markComplete(3, true);
+console.log('${myTodoCollection.userName}');
+myTodoCollection.todoItems.forEach((item) => {
+    item.printDetails();
+});
 //# sourceMappingURL=index.js.map

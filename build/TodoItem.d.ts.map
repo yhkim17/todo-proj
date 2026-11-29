@@ -1,0 +1,1 @@
+{"version":3,"file":"TodoItem.d.ts","sourceRoot":"","sources":["../src/TodoItem.ts"],"names":[],"mappings":"AAAA,cAAM,QAAQ;IAES,EAAE,EAAG,MAAM;IACX,IAAI,EAAG,MAAM;IACb,QAAQ,EAAG,OAAO;IAFrC,YAAmB,EAAE,EAAG,MAAM,EACX,IAAI,EAAG,MAAM,EACb,QAAQ,GAAG,OAAe,EAK5C;IAED,YAAY,IAAK,IAAI,CAEpB;CACJ;eAEc,QAAQ"}
